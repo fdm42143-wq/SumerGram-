@@ -1,0 +1,6 @@
+{
+  "name": "SumerGram - سومرگرام",
+  "description": "تطبيق تواصل فوري بتصميم زجاجي فاخر مستوحى من تليجرام، سريع، مع ملصقات، تسجيل دخول سهل بالاسم واليوزر والرمز، لوحة مطور وتوثيق، وربط مباشر بـ Supabase.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
